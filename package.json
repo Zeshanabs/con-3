@@ -1,0 +1,30 @@
+{
+  "name": "kharals-ventures-blueprint-contractor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "node scripts/make-sitemap.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "pdfs": "node scripts/make-pdfs.mjs",
+    "sitemap": "node scripts/make-sitemap.mjs"
+  },
+  "dependencies": {
+    "countup.js": "^2.8.0",
+    "gsap": "^3.12.5",
+    "lenis": "^1.1.13",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "swiper": "^11.1.15"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^5.4.11"
+  }
+}

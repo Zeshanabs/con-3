@@ -1,0 +1,34 @@
+{
+  "_note": "COMPANY DETAILS — edit here. Values marked placeholder:true or containing [ ] are for the client to confirm.",
+  "name": "Kharal's Ventures",
+  "legalName": "Kharal's Ventures (SMC-Private) Limited",
+  "tagline": "Contractor · Developer · Real Estate",
+  "phone": "0334-2222661",
+  "phoneIntl": "+923342222661",
+  "whatsapp": "923342222661",
+  "email": "info@kharalsventures.com",
+  "addresses": [
+    { "label": "Head Office", "line": "J Block, Gulberg Residencia, Islamabad" },
+    { "label": "Site Office", "line": "Main GT Road near Fresco Sweet, DHA-2, Islamabad" }
+  ],
+  "hours": "Mon – Sat · 9:00 am – 6:00 pm",
+  "secpCuin": "0369729",
+  "ntn": "K740698",
+  "pecCategory": "[PEC CATEGORY — TO BE CONFIRMED]",
+  "pecPlaceholder": true,
+  "since": "20XX",
+  "sincePlaceholder": true,
+  "ceo": "Rai Mehtab Hussain Kharal",
+  "director": "Bilal Pervaiz Chatta",
+  "profilePdf": "/docs/kharals-ventures-company-profile.pdf",
+  "prequalPdf": "/docs/prequalification-pack.pdf",
+  "stats": [
+    { "value": 120, "suffix": "+", "label": "Projects Delivered", "placeholder": true },
+    { "value": 2.5, "decimals": 1, "suffix": "M", "label": "Sq ft Constructed", "placeholder": true },
+    { "value": 35, "suffix": "+", "label": "Public-Sector Works", "placeholder": true },
+    { "value": 350, "suffix": "+", "label": "Workforce", "placeholder": true }
+  ],
+  "vision": "To be among Pakistan's most trusted builders of public and private infrastructure — known for engineering discipline, on-time delivery and complete transparency.",
+  "mission": "Deliver buildings, roads, water and housing works to specification, on schedule and within budget, while protecting our people, our clients' interests and the communities we build for.",
+  "values": ["Engineering discipline", "Transparency in every BOQ", "Safety before speed", "Accountable delivery", "Respect for public money"]
+}

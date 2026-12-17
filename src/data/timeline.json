@@ -1,0 +1,18 @@
+{
+  "_note": "SAMPLE history — replace years and milestones with the real company history.",
+  "history": [
+    { "year": "20XX", "title": "Company founded", "text": "Kharal's Ventures begins as a building contractor in Islamabad." },
+    { "year": "20XX", "title": "SMC-Private Limited", "text": "Incorporated with SECP (CUIN 0369729) and registered with FBR (NTN K740698)." },
+    { "year": "2022", "title": "First public-sector works", "text": "Water and building works for PHED and Health Department completed." },
+    { "year": "2023", "title": "Roads division", "text": "Own rollers, dumpers and batching capacity added for roads and PCC works." },
+    { "year": "2024", "title": "Real estate & housing", "text": "Housing scheme infrastructure and property sales launched near DHA-2." },
+    { "year": "2026", "title": "Scaling up", "text": "PEC category upgrade and ISO 9001/14001/45001 roadmap underway." }
+  ],
+  "process": [
+    { "step": "Survey", "text": "Site survey, levels, soil and existing-services investigation." },
+    { "step": "Design", "text": "Drawings, BOQ, specifications and method statements." },
+    { "step": "Approvals", "text": "Authority approvals, NOCs and client sign-offs." },
+    { "step": "Construction", "text": "Execution with QA/QC testing and HSE controls." },
+    { "step": "Handover", "text": "Snagging, as-builts, completion certificate and warranty." }
+  ]
+}

@@ -1,0 +1,8 @@
+[
+  { "code": "SECP", "name": "Securities & Exchange Commission of Pakistan", "detail": "Incorporated as SMC-Private Limited", "number": "CUIN 0369729", "status": "Held", "pdf": "/docs/certificate-secp-incorporation.pdf" },
+  { "code": "FBR", "name": "Federal Board of Revenue", "detail": "National Tax Number / Active Taxpayer", "number": "NTN K740698", "status": "Held", "pdf": "/docs/certificate-fbr-ntn.pdf" },
+  { "code": "PEC", "name": "Pakistan Engineering Council", "detail": "Constructor / Operator licence", "number": "[PEC CATEGORY — TO BE CONFIRMED]", "status": "Placeholder", "pdf": "/docs/certificate-pec-placeholder.pdf" },
+  { "code": "ISO 9001", "name": "Quality Management System", "detail": "Certification roadmap", "number": "—", "status": "Planned", "pdf": null },
+  { "code": "ISO 14001", "name": "Environmental Management System", "detail": "Certification roadmap", "number": "—", "status": "Planned", "pdf": null },
+  { "code": "ISO 45001", "name": "Occupational Health & Safety", "detail": "Certification roadmap", "number": "—", "status": "Planned", "pdf": null }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "building-construction",
+    "number": "01",
+    "icon": "building",
+    "title": "Building Construction",
+    "short": "Residential, commercial and institutional buildings — grey structure to turnkey.",
+    "intro": "From single residential blocks to schools, health units and commercial plazas, we deliver building works under a single accountable contract: structure, finishes and MEP coordination, executed to approved drawings and the specifications in the BOQ.",
+    "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=70",
+    "image2": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=70",
+    "subtypes": [
+      "Residential",
+      "Commercial",
+      "Institutional"
+    ],
+    "scope": [
+      "Grey structure (RCC frame, masonry, roofing)",
+      "Turnkey finishing: flooring, plaster, paint, woodwork",
+      "Schools, BHUs, offices and boundary walls",
+      "Renovation, rehabilitation and extensions",
+      "Plumbing, electrification and fire-safety coordination",
+      "External development: paving, drainage, landscaping"
+    ],
+    "deliverables": [
+      "Approved shop drawings",
+      "Material test reports",
+      "Weekly progress reports",
+      "As-built drawings & handover file"
+    ],
+    "category": "Buildings"
+  },
+  {
+    "slug": "roads-infrastructure",
+    "number": "02",
+    "icon": "road",
+    "title": "Roads & Infrastructure",
+    "short": "Asphalt carpeting, PCC streets, culverts and drainage.",
+    "intro": "We build and rehabilitate rural and urban roads, streets and allied structures for local government and development authorities — with our own compaction, haulage and batching plant support so quality is controlled in-house.",
+    "image": "https://images.unsplash.com/photo-1465447142348-e9952c393450?auto=format&fit=crop&w=1600&q=70",
+    "image2": "https://images.unsplash.com/photo-1503708928676-1cb796a0891e?auto=format&fit=crop&w=1600&q=70",
+    "subtypes": [
+      "Carpeting",
+      "PCC",
+      "Culverts"
+    ],
+    "scope": [
+      "Asphalt carpeting and overlays",
+      "PCC streets and tuff-tile paving",
+      "Box and pipe culverts, causeways",
+      "Sub-base, base course and compaction",
+      "Side drains, kerbs and retaining walls",
+      "Road furniture and markings"
+    ],
+    "deliverables": [
+      "Level sheets",
+      "Compaction (FDD) test results",
+      "Asphalt / concrete mix designs",
+      "Completion certificates"
+    ],
+    "category": "Roads"
+  },
+  {
+    "slug": "water-supply-sewerage",
+    "number": "03",
+    "icon": "water",
+    "title": "Water Supply & Sewerage",
+    "short": "Water supply schemes, pipelines, tanks and sewerage networks.",
+    "intro": "Water and sanitation works serve communities for decades. We lay distribution networks, build overhead and ground reservoirs, and install sewerage and drainage lines with pressure-tested, documented quality.",
+    "image": "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1600&q=70",
+    "image2": "https://images.unsplash.com/photo-1574482620811-1aa16ffe3c82?auto=format&fit=crop&w=1600&q=70",
+    "subtypes": [
+      "Supply schemes",
+      "Sewerage",
+      "Storage"
+    ],
+    "scope": [
+      "Water supply schemes and distribution lines",
+      "Tube-well, pump house and rising mains",
+      "Overhead and ground storage reservoirs",
+      "Sewerage lines, manholes and disposal works",
+      "Storm-water drainage",
+      "Hydro-testing and commissioning"
+    ],
+    "deliverables": [
+      "Hydrostatic test records",
+      "Pipe & fitting certificates",
+      "Network as-builts",
+      "O&M handover notes"
+    ],
+    "category": "Water"
+  },
+  {
+    "slug": "real-estate-housing",
+    "number": "04",
+    "icon": "house",
+    "title": "Real Estate & Housing Schemes",
+    "short": "Housing scheme development, property sales and investment advisory.",
+    "intro": "Alongside contracting, Kharal's Ventures develops and markets residential property in Islamabad — from housing-scheme infrastructure to built homes — with the same transparency we bring to public works.",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=70",
+    "image2": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1600&q=70",
+    "subtypes": [
+      "Development",
+      "Sales",
+      "Investment"
+    ],
+    "scope": [
+      "Housing-scheme infrastructure and plot development",
+      "Design-and-build homes for plot owners",
+      "Property sales, resale and rentals",
+      "Investment advisory in Islamabad & Rawalpindi",
+      "Documentation and transfer support",
+      "Construction-on-your-plot packages"
+    ],
+    "deliverables": [
+      "Clear title verification",
+      "Fixed-price build packages",
+      "Payment schedules",
+      "Possession & handover"
+    ],
+    "category": "Housing"
+  }
+]

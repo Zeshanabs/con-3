@@ -1,0 +1,301 @@
+[
+  {
+    "slug": "boys-school-block-rawalpindi",
+    "sample": true,
+    "featured": true,
+    "title": "Construction of Boys School Block, Rawalpindi",
+    "client": "C&W Punjab",
+    "location": "Rawalpindi, Punjab",
+    "value": 48500000,
+    "year": 2025,
+    "duration": "14 months",
+    "status": "Ongoing",
+    "progress": 62,
+    "category": "Buildings",
+    "scope": [
+      "Double-storey RCC frame classroom block (12 rooms)",
+      "Staff room, washrooms and stair core",
+      "Electrification and plumbing",
+      "Boundary wall and external paving"
+    ],
+    "summary": "A two-storey classroom block for a government boys' high school, built to C&W Punjab standard drawings with phased handover so classes continue during works.",
+    "images": [
+      "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a?auto=format&fit=crop&w=1600&q=70"
+    ]
+  },
+  {
+    "slug": "road-carpeting-gujar-khan",
+    "sample": true,
+    "featured": true,
+    "title": "Road Carpeting 4.2 km, Tehsil Gujar Khan",
+    "client": "LG&CD",
+    "location": "Gujar Khan, Rawalpindi",
+    "value": 63000000,
+    "year": 2024,
+    "duration": "7 months",
+    "status": "Completed",
+    "progress": 100,
+    "category": "Roads",
+    "scope": [
+      "Sub-grade preparation and base course",
+      "50 mm asphalt wearing course over 4.2 km",
+      "3 pipe culverts and side drains",
+      "Shoulders and road markings"
+    ],
+    "summary": "Rehabilitation and carpeting of a 4.2 km rural link road connecting three villages to the Gujar Khan main road, completed ahead of the monsoon.",
+    "images": [
+      "https://images.unsplash.com/photo-1503708928676-1cb796a0891e?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1465447142348-e9952c393450?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1580901368919-7738efb0f87e?auto=format&fit=crop&w=1600&q=70"
+    ]
+  },
+  {
+    "slug": "water-supply-scheme-islamabad-rural",
+    "sample": true,
+    "featured": true,
+    "title": "Water Supply Scheme, Islamabad Rural",
+    "client": "CDA",
+    "location": "Islamabad Rural",
+    "value": 92000000,
+    "year": 2025,
+    "duration": "12 months (proposed)",
+    "status": "Bid Submitted",
+    "progress": 0,
+    "category": "Water",
+    "scope": [
+      "Tube-well and pump house",
+      "Rising main and 9 km distribution network",
+      "50,000-gallon overhead reservoir",
+      "House connections and testing"
+    ],
+    "summary": "Technical and financial bid submitted for a complete rural water supply scheme serving approximately 1,800 households.",
+    "images": [
+      "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=1600&q=70"
+    ]
+  },
+  {
+    "slug": "bhu-renovation-attock",
+    "sample": true,
+    "featured": true,
+    "title": "BHU Renovation & Boundary Wall, Attock",
+    "client": "Health Dept.",
+    "location": "Attock, Punjab",
+    "value": 18700000,
+    "year": 2024,
+    "duration": "5 months",
+    "status": "Completed",
+    "progress": 100,
+    "category": "Buildings",
+    "scope": [
+      "Roof waterproofing and re-plastering",
+      "New flooring, doors and windows",
+      "Washroom and water-tank rehabilitation",
+      "350 rft boundary wall with gate"
+    ],
+    "summary": "Renovation of a Basic Health Unit while it remained operational, plus a new boundary wall and gate for patient safety.",
+    "images": [
+      "https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1600&q=70"
+    ]
+  },
+  {
+    "slug": "residential-block-gulberg-residencia",
+    "sample": true,
+    "featured": true,
+    "title": "Residential Block, Gulberg Residencia",
+    "client": "Private",
+    "location": "Gulberg Residencia, Islamabad",
+    "value": 35000000,
+    "year": 2025,
+    "duration": "10 months",
+    "status": "Ongoing",
+    "progress": 41,
+    "category": "Private",
+    "scope": [
+      "Basement + ground + first floor residence",
+      "Grey structure and turnkey finishes",
+      "Solar-ready electrical design",
+      "Landscaping and driveway"
+    ],
+    "summary": "A 1-kanal family residence built on a fixed-price turnkey package with fortnightly client walk-throughs.",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=70"
+    ]
+  },
+  {
+    "slug": "pcc-streets-chakri",
+    "sample": true,
+    "featured": true,
+    "title": "PCC Streets & Drains, Union Council Chakri",
+    "client": "LG&CD",
+    "location": "Chakri, Rawalpindi",
+    "value": 22400000,
+    "year": 2023,
+    "duration": "4 months",
+    "status": "Completed",
+    "progress": 100,
+    "category": "Roads",
+    "scope": [
+      "2.1 km PCC streets (6\" thick)",
+      "Brick-lined side drains",
+      "Culvert crossings",
+      "Street-level re-grading"
+    ],
+    "summary": "Plain-cement-concrete streets and drains for a densely populated union council, executed in sections to keep homes accessible.",
+    "images": [
+      "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&w=1600&q=70"
+    ]
+  },
+  {
+    "slug": "sewerage-network-taxila",
+    "sample": true,
+    "featured": true,
+    "title": "Sewerage Network Rehabilitation, Taxila",
+    "client": "TMA Taxila",
+    "location": "Taxila, Rawalpindi",
+    "value": 41000000,
+    "year": 2025,
+    "duration": "9 months",
+    "status": "Ongoing",
+    "progress": 28,
+    "category": "Water",
+    "scope": [
+      "5.6 km RCC sewer lines (9\"–24\")",
+      "120 manholes with covers",
+      "Disposal works upgrade",
+      "Road restoration after trenching"
+    ],
+    "summary": "Replacement of a failed sewer network in a congested urban area with traffic management and night working where required.",
+    "images": [
+      "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1574482620811-1aa16ffe3c82?auto=format&fit=crop&w=1600&q=70"
+    ]
+  },
+  {
+    "slug": "housing-scheme-infrastructure-dha2",
+    "sample": true,
+    "featured": true,
+    "title": "Housing Scheme Infrastructure, GT Road Corridor",
+    "client": "Kharal's Ventures Development",
+    "location": "Near DHA-2, Islamabad",
+    "value": 120000000,
+    "year": 2024,
+    "duration": "Phase 1 — 18 months",
+    "status": "Ongoing",
+    "progress": 55,
+    "category": "Housing",
+    "scope": [
+      "Plot demarcation and earthworks",
+      "Internal roads and street lighting",
+      "Water supply and sewerage networks",
+      "Boundary wall and main gate"
+    ],
+    "summary": "Phase-1 infrastructure for a gated residential community, with roads, utilities and boundary wall delivered before plot handover.",
+    "images": [
+      "https://images.unsplash.com/photo-1580901368919-7738efb0f87e?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1576941089067-2de3c901e126?auto=format&fit=crop&w=1600&q=70"
+    ]
+  },
+  {
+    "slug": "girls-college-hostel-chakwal",
+    "sample": true,
+    "featured": true,
+    "title": "Girls College Hostel Block, Chakwal",
+    "client": "C&W Punjab",
+    "location": "Chakwal, Punjab",
+    "value": 76500000,
+    "year": 2023,
+    "duration": "16 months",
+    "status": "Completed",
+    "progress": 100,
+    "category": "Buildings",
+    "scope": [
+      "Three-storey 60-bed hostel",
+      "Dining hall and kitchen",
+      "Solar water heating",
+      "Security wall and guard room"
+    ],
+    "summary": "A three-storey hostel block delivered to C&W Punjab specifications and handed over with full as-built documentation.",
+    "images": [
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1600&q=70"
+    ]
+  },
+  {
+    "slug": "villa-dha2-private",
+    "sample": true,
+    "featured": false,
+    "title": "Private Villa, DHA Phase-2",
+    "client": "Private",
+    "location": "DHA Phase-2, Islamabad",
+    "value": 52000000,
+    "year": 2024,
+    "duration": "12 months",
+    "status": "Completed",
+    "progress": 100,
+    "category": "Private",
+    "scope": [
+      "2-kanal double-storey villa",
+      "Imported fittings and fixtures",
+      "Home automation pre-wiring",
+      "Swimming pool and landscaping"
+    ],
+    "summary": "A turnkey luxury villa built for an overseas Pakistani client, managed with weekly video site reports.",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1600&q=70",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=70"
+    ]
+  },
+  {
+    "slug": "culverts-kallar-syedan",
+    "sample": true,
+    "featured": false,
+    "title": "Box Culverts & Causeway, Kallar Syedan",
+    "client": "Highways Dept. Punjab",
+    "location": "Kallar Syedan, Rawalpindi",
+    "value": 29800000,
+    "year": 2025,
+    "duration": "6 months (proposed)",
+    "status": "Bid Submitted",
+    "progress": 0,
+    "category": "Roads",
+    "scope": [
+      "2 RCC box culverts",
+      "Irish causeway with approach slabs",
+      "Stone pitching and wing walls"
+    ],
+    "summary": "Bid submitted for flood-resilient crossings on a seasonal nullah.",
+    "images": [
+      "https://images.unsplash.com/photo-1465447142348-e9952c393450?auto=format&fit=crop&w=1600&q=70"
+    ]
+  },
+  {
+    "slug": "overhead-reservoir-fateh-jang",
+    "sample": true,
+    "featured": false,
+    "title": "Overhead Reservoir 50,000 Gallons, Fateh Jang",
+    "client": "PHED Punjab",
+    "location": "Fateh Jang, Attock",
+    "value": 33600000,
+    "year": 2022,
+    "duration": "8 months",
+    "status": "Completed",
+    "progress": 100,
+    "category": "Water",
+    "scope": [
+      "RCC overhead reservoir on 4 columns",
+      "Inlet, outlet and overflow pipework",
+      "Leak testing and disinfection"
+    ],
+    "summary": "An overhead reservoir delivered with full hydro-test records and commissioning support.",
+    "images": [
+      "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=1600&q=70"
+    ]
+  }
+]

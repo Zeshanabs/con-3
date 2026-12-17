@@ -1,0 +1,117 @@
+/* =====================================================================
+   Global styles. Brand colours are defined in tailwind.config.js.
+   The few raw hex values below mirror that palette (for CSS-only effects).
+   ===================================================================== */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; scroll-behavior: auto; }
+  body { @apply bg-navy font-sans text-ivory; font-weight: 400; }
+  h1, h2, h3, h4 { @apply font-extrabold uppercase; letter-spacing: -0.02em; line-height: 1.02; }
+  ::selection { background: #AA784E; color: #F6F1E7; }
+  :focus-visible { outline: 2px solid #C99A6B; outline-offset: 3px; }
+  img { max-width: 100%; }
+}
+
+/* Lenis smooth scroll required styles */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+@layer components {
+  .container-site { @apply mx-auto w-full max-w-site px-5 sm:px-8; }
+
+  /* Blueprint grid motif: 48px squares, bronze lines at 9% opacity */
+  .bp-grid {
+    background-image:
+      linear-gradient(rgba(170, 120, 78, 0.09) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(170, 120, 78, 0.09) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  /* Eyebrow label with skewed bronze parallelogram */
+  .eyebrow { @apply inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-eyebrow text-bronze-light sm:text-xs; }
+  .eyebrow::before { content: ''; @apply inline-block h-3 w-5 bg-bronze; transform: skewX(-24deg); }
+
+  /* Outlined key word: transparent fill, 1.5px bronze stroke */
+  /* The letter interior is painted in the section background colour and the stroke (3px, half hidden
+     behind the fill) shows as a crisp 1.5px outline. This hides the overlapping contours of the
+     variable font that a transparent fill would reveal. */
+  .outline-word { position: relative; display: inline-block; color: var(--outline-bg, #082B36); -webkit-text-stroke: 3px #AA784E; paint-order: stroke fill; }
+  .bg-navy-dark .outline-word { --outline-bg: #041A21; }
+  .bg-ivory .outline-word, .section-light .outline-word { --outline-bg: #F6F1E7; }
+  .outline-word .fill { position: absolute; inset: 0; color: #AA784E; -webkit-text-stroke: 0; clip-path: inset(0 100% 0 0); white-space: nowrap; }
+
+  .btn { @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 text-xs font-bold uppercase tracking-[0.14em] transition-all duration-300; }
+  .btn-bronze { @apply btn bg-bronze text-ivory hover:bg-bronze-dark; }
+  .btn-outline { @apply btn border border-ivory/40 text-ivory hover:border-bronze-light hover:text-bronze-light; }
+  .btn-outline-navy { @apply btn border border-navy/30 text-navy hover:border-bronze hover:text-bronze; }
+
+  .badge-outline { @apply inline-flex items-center border border-bronze/60 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-bronze-light; }
+
+  .pill { @apply inline-flex items-center whitespace-nowrap px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-white; }
+  .pill-ongoing { background: #AA784E; }
+  .pill-completed { background: #3FA37A; }
+  .pill-bid { background: #6F8F9A; }
+  .pill-open { background: #3FA37A; }
+  .pill-closed { background: #4a5a60; }
+
+  .card-dark { @apply border border-ivory/10 bg-navy-mid/40; }
+  .section { @apply py-20 sm:py-28; }
+  .section-light { @apply bg-ivory text-navy; }
+  .h-section { @apply text-3xl sm:text-4xl lg:text-5xl; }
+
+  .sample-tag { @apply inline-block border border-dashed border-bronze-light/70 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-widest text-bronze-light; }
+  .section-light .sample-tag { @apply border-bronze text-bronze; }
+
+  .field { @apply w-full border border-ivory/20 bg-navy-dark/60 px-4 py-3 text-sm text-ivory placeholder:text-ivory/40 focus:border-bronze-light focus:outline-none; }
+  .label { @apply mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.14em] text-bronze-light; }
+}
+
+/* Sector card hover: bronze border + icon rotates 90° */
+.sector-card { transition: border-color .35s, background-color .35s; }
+.sector-card .sector-icon { transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+.sector-card:hover, .sector-card:focus-visible { border-color: #AA784E; }
+.sector-card:hover .sector-icon, .sector-card:focus-visible .sector-icon { transform: rotate(90deg); }
+
+/* Hero photo diagonal cut */
+.hero-clip { clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%); }
+@media (max-width: 1023px) { .hero-clip { clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%); } }
+
+/* Crane hook swing (pivot at top) */
+.crane-hook { transform-origin: 50% 0; animation: swing 4.5s ease-in-out infinite; }
+@keyframes swing { 0%,100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+
+/* Word-split headings */
+.split-line { display: inline-block; overflow: hidden; vertical-align: top; padding: 0 .05em .06em; margin: 0 -.05em; }
+.split-word { display: inline-block; will-change: transform; }
+
+:root { --swiper-theme-color: #C99A6B; --swiper-navigation-size: 26px; }
+.swiper-pagination-bullet { background: #C99A6B !important; opacity: .4; }
+.swiper-pagination-bullet-active { opacity: 1; }
+
+/* ======================= Reduced motion ======================= */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+  .crane-hook { animation: none; }
+  .outline-word .fill { clip-path: inset(0 0 0 0); }
+}
+
+/* ======================= Print (tender pages etc.) ======================= */
+@media print {
+  @page { margin: 14mm; }
+  body { background: #fff !important; color: #000 !important; }
+  .no-print, header[data-site-header], footer[data-site-footer], .wa-float { display: none !important; }
+  .print-only { display: block !important; }
+  .bp-grid { background: none !important; }
+  main * { color: #000 !important; background: transparent !important; box-shadow: none !important; -webkit-text-stroke: 0 !important; }
+  .outline-word .fill { display: none; }
+  .print-table { width: 100%; border-collapse: collapse; font-size: 10pt; }
+  .print-table th, .print-table td { border: 1px solid #999 !important; padding: 4pt 6pt; text-align: left; }
+  a[href$=".pdf"]::after { content: " (" attr(href) ")"; font-size: 8pt; }
+  [data-reveal], .split-word { opacity: 1 !important; transform: none !important; }
+}
+.print-only { display: none; }

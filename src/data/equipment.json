@@ -1,0 +1,17 @@
+{
+  "_note": "SAMPLE equipment fleet — replace counts with the verified fleet list.",
+  "sample": true,
+  "items": [
+    { "name": "Excavators", "count": 8, "icon": "excavator", "note": "Tracked & wheeled, 0.8–1.2 m³" },
+    { "name": "Mixers & Batching", "count": 12, "icon": "mixer", "note": "Incl. 1 × 30 m³/h batching plant" },
+    { "name": "Rollers", "count": 6, "icon": "roller", "note": "Vibratory & tandem, 3–12 t" },
+    { "name": "Dumpers", "count": 15, "icon": "dumper", "note": "10–20 t haulage" },
+    { "name": "Support Vehicles", "count": 20, "icon": "truck", "note": "Water bowsers, pickups, loaders" }
+  ],
+  "resources": [
+    { "label": "Engineers (civil, MEP, QS)", "value": 18 },
+    { "label": "Site supervisors", "value": 26 },
+    { "label": "Skilled trades", "value": 210 },
+    { "label": "Material test lab", "value": 1 }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "_note": "SAMPLE tender notices — replace with live notices. Dates are ISO (YYYY-MM-DD). Put PDFs in public/docs/.",
+  "sample": true,
+  "notices": [
+    { "id": "T-2026-014", "title": "Construction of Additional Classrooms, GHS Dhok Kala Khan", "department": "C&W Punjab — Rawalpindi Circle", "category": "Buildings", "published": "2026-12-02", "closing": "2027-01-08", "opening": "2027-01-08", "estimate": 28500000, "status": "Open", "pdf": "/docs/tender-notice-T-2026-014.pdf" },
+    { "id": "T-2026-015", "title": "Rehabilitation of Metalled Road Mandra–Sukho (3.6 km)", "department": "LG&CD — Rawalpindi", "category": "Roads", "published": "2026-12-05", "closing": "2027-01-12", "opening": "2027-01-12", "estimate": 54000000, "status": "Open", "pdf": "/docs/tender-notice-T-2026-015.pdf" },
+    { "id": "T-2026-016", "title": "Water Supply Scheme Phase-II, Tarlai Kalan", "department": "CDA — Water Supply Directorate", "category": "Water", "published": "2026-11-28", "closing": "2026-12-30", "opening": "2026-12-30", "estimate": 71000000, "status": "Open", "pdf": "/docs/tender-notice-T-2026-016.pdf" },
+    { "id": "T-2026-011", "title": "Sub-Contract Invitation: Finishing Works, Residential Block B", "department": "Kharal's Ventures (Sub-contract)", "category": "Private", "published": "2026-11-15", "closing": "2026-12-20", "opening": "2026-12-21", "estimate": 9500000, "status": "Open", "pdf": "/docs/tender-notice-T-2026-011.pdf" },
+    { "id": "T-2026-009", "title": "Sewerage & Drainage, Sector Extension Taxila", "department": "TMA Taxila", "category": "Water", "published": "2026-10-10", "closing": "2026-11-14", "opening": "2026-11-14", "estimate": 41000000, "status": "Bid Submitted", "pdf": "/docs/tender-notice-T-2026-009.pdf" },
+    { "id": "T-2026-006", "title": "Boundary Wall & Guard Room, BHU Hazro", "department": "Health Dept. Punjab", "category": "Buildings", "published": "2026-09-01", "closing": "2026-10-02", "opening": "2026-10-02", "estimate": 7800000, "status": "Closed", "pdf": "/docs/tender-notice-T-2026-006.pdf" }
+  ],
+  "prequalPack": [
+    { "name": "Company Profile", "file": "/docs/kharals-ventures-company-profile.pdf" },
+    { "name": "Prequalification Documents Pack (combined)", "file": "/docs/prequalification-pack.pdf" },
+    { "name": "SECP Certificate of Incorporation", "file": "/docs/certificate-secp-incorporation.pdf" },
+    { "name": "FBR NTN Certificate", "file": "/docs/certificate-fbr-ntn.pdf" },
+    { "name": "PEC Licence [placeholder]", "file": "/docs/certificate-pec-placeholder.pdf" },
+    { "name": "List of Plant & Machinery", "file": "/docs/plant-and-machinery-list.pdf" },
+    { "name": "Key Personnel CVs Summary", "file": "/docs/key-personnel.pdf" },
+    { "name": "Completed Works Statement", "file": "/docs/completed-works-statement.pdf" }
+  ]
+}
