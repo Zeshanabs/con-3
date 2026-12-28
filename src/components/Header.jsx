@@ -77,7 +77,7 @@ export default function Header() {
   };
 
   const linkCls = ({ isActive }) =>
-    `relative py-2 text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors hover:text-bronze-light ${isActive ? 'text-bronze-light' : 'text-ivory/90'}`;
+    `relative py-2 text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:bg-bronze-light after:transition-transform after:duration-300 hover:text-bronze-light ${isActive ? 'text-bronze-light after:scale-x-100' : 'text-ivory/90 after:scale-x-0 hover:after:scale-x-100'}`;
 
   return (
     <header
